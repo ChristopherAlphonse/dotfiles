@@ -319,6 +319,8 @@ alias kiro='kiro-cli --v3'
 alias krio='kiro-cli --v3'
 alias source-shell='source ~/.zshrc'
 alias ss='source ~/.zshrc && cls'
+alias worktree-list='git worktree list; git worktree prune -n -v; ls -d .worktrees ../*worktree*(N) 2>/dev/null'
+alias worktree-stash="git stash list; git status --porcelain | head; git worktree list"
 
 # --------------------------------------------------
 # Load Oh My Zsh & Powerlevel10k config
